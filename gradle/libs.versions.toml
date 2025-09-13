@@ -1,0 +1,18 @@
+[versions]
+# https://github.com/JetBrains/compose-multiplatform/releases
+jetbrainsComposeMultiplatformVersion = "1.10.0-alpha01"
+jetbrainsComposeMaterial3Version = "1.10.0-alpha01"
+androidMaxSdk = "36"
+androidMinSdk = "26"
+kotlinTargetVersion = "JVM_24"
+kotlinApiVersion = "KOTLIN_2_2"
+kotlinVersion = "2.2.20"
+javaTargetVersion = "VERSION_24"
+
+[libraries]
+jetbrainsComposeMaterial3 = { module = "org.jetbrains.compose.material3:material3", version.ref = "jetbrainsComposeMaterial3Version" }
+
+[plugins]
+jetbrainsComposeMultiplatform = { id = "org.jetbrains.compose", version.ref = "jetbrainsComposeMultiplatformVersion" }
+jetbrainsComposeCompiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlinVersion" }
+kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlinVersion" }
